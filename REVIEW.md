@@ -1,6 +1,6 @@
 # 代码与安全审查报告（REVIEW.md）
 
-- **审查对象**：`/data/workspace/baidu-batch-transfer-review` 全部源码（含 `baidu_core/`、CLI、GUI 及辅助脚本）
+- **审查对象**：本仓库全部源码（含 `baidu_core/`、CLI、GUI 及辅助脚本）
 - **审查方式**：全量源码静态审查 + 缺陷修复 + 离线编译/CLI/单元测试（全程不联网、不使用真实 Cookie、不执行真实转存）
 
 ---
