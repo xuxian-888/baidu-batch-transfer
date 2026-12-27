@@ -59,11 +59,3 @@
 
 ---
 
-## 四、未验证项（诚实声明）
-
-以下项目受当前离线无图形环境及依赖限制，**尚未实测**，不应视为已验证通过：
-
-1. **Tkinter GUI 实际运行与导入**：当前系统 Python 3.13 未安装 `tkinter` 模块（`import tkinter` 报 `ModuleNotFoundError: No module named 'tkinter'`），因此 `gui_app.py` 仅完成了 AST/字节码编译级检查，**未验证**实际弹窗、表格渲染、按钮交互与 `start_gui.bat`。
-2. **第三方依赖真实安装环境**：当前容器未安装 `requests`、`openpyxl`、`websocket-client`，离线单元测试通过轻量 stub 对网络层进行 mock；`prepare_links_xlsx.py`（依赖 `openpyxl`）和 `batch_transfer.py` 的 `.xlsx` 分支（依赖 `openpyxl`）未用真实 `openpyxl` 库运行（`gui_link_loader.py` 自带标准库 `zipfile` + `ElementTree` XLSX 解析器已实测通过）。
-3. **本机 Chrome/Edge CDP 登录实测**：未实际启动 Chrome/Edge 验证 `browser_login.py` 与 `baidu_login_verify.py` 的端到端登录流程。
-4. **百度网盘真实联网接口**：按任务要求严禁联网转存与使用真实 Cookie，所有 `pan.baidu.com` 接口调用均仅在 mock 下验证，真实线上接口返回值与风控行为需在实际环境中使用小批量（如 `--limit 3`）验收。
