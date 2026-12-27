@@ -1,0 +1,70 @@
+# Python / 环境 / 缓存
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 敏感凭证 / Cookie / 环境变量（绝不入库）
+*cookie*
+*Cookie*
+*COOKIE*
+cookies.*
+cookie.txt
+.env
+.env.*
+*.pem
+*.key
+
+# 本地运行状态、断点与日志
+.batch-work/
+progress/
+gui_state.db
+gui_state.db-*
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.jsonl
+*.log
+monitor_status.json
+monitor_status.py
+watch_process.py
+
+# 本地结果 CSV、导出报表与真实链接表
+results.csv
+results_*.csv
+*_results.csv
+export_*.csv
+export_*.py
+restore_*.py
+input_report.md
+check_report.md
+input.audit.csv
+links.cleaned.csv
+check_*.csv
+check_*.json
+valid_links.csv
+invalid_links.csv
+wrong_pwd_links.csv
+need_pwd_links.csv
+*.xlsx
+*.xlsm
+*.tsv
+
+# 保留示例文件
+!links.example.csv
+!links.example.txt
+
+# 临时文件与系统垃圾
+*.tmp
+*.bak
+tmp_*
+.DS_Store
+Thumbs.db
