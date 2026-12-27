@@ -4,6 +4,17 @@
 
 核心转存逻辑基于 [mrzhangeh/baidupan-transfer](https://github.com/mrzhangeh/baidupan-transfer)（MIT 许可证），在此基础上扩展为多链接队列、断点状态库、桌面 GUI 与链接失效检测工具集。
 
+## 怎么使用
+
+1. **下载并解压**：前往 [Releases 页面](https://github.com/xuxian-888/baidu-batch-transfer/releases) 下载最新 `.zip` 压缩包，完整解压到任意文件夹（支持中文路径）。
+2. **安装 Python 3.10+**：前往 [python.org](https://www.python.org/downloads/) 下载安装 Python 3.10 或更高版本，安装时勾选 **Add python.exe to PATH**（未安装时运行启动脚本也会提示）。
+3. **启动程序**：双击 `start_gui.bat`，等待自动检查环境并安装依赖（首次运行下载依赖会稍慢）。
+4. **导入链接表**：界面打开后，导入分享链接表（支持 Excel / CSV / TXT）。
+5. **登录网盘**：点击「浏览器登录」，在弹出窗口中扫码登录百度网盘。
+6. **开始转存**：设置网盘保存目录并点击开始转存，过程中可随时停止，下次打开可断点续跑。
+
+> 以上为 Windows 图形界面快速步骤；Linux / macOS、命令行用法及详细参数见下文。
+
 ## 核心功能
 
 - **多格式导入与去重**：支持 CSV / TSV / TXT / XLSX / XLSM，自动规范化并去重同一 `surl`（兼容 `/s/1xxxx` 与 `/share/init?surl=xxxx`），自动提取 URL 或文本中的提取码。
